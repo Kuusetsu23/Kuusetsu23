@@ -29,8 +29,8 @@ DEFAULT_PROFILE: dict[str, object] = {
     "github_username": "Kuusetsu23",
     "display_name": "Kuusetsu",
     "alias": "Kuusetsu23",
-    "tagline": "Informatics Engineering Student · IoT & Homelab Tinkerer · Practicum Assistant",
-    "role": "Informatics Engineering Student · IoT & Homelab Tinkerer · Practicum Assistant",
+    "tagline": "IoT · Homelab · Practicum Asst",
+    "role": "IT Student · IoT & Homelab",
     "mode": "Homelab & IoT",
     "status": "BUILDING & LEARNING",
     "contact": "Discord DMs",
@@ -769,11 +769,6 @@ def render_readme(t: dict[str, str]) -> str:
     github_url = f"https://github.com/{github_username}"
     status_badge = "_".join(status_raw.upper().replace("&", "AND").split())
     about_text = up.esc(" ".join(str(line).replace("**", "") for line in PROFILE.get("about", [])))
-    featured_projects = PROFILE.get("featured_projects") or []
-    featured_links = "\n".join(
-        f"- [{up.esc(str(project['name']))}]({up.esc(str(project['url']))})"
-        for project in featured_projects
-    )
     return f'''<div align="center">
 
 <img src="assets/header.svg" width="100%" alt="{name} - the wired" />
@@ -796,11 +791,6 @@ def render_readme(t: dict[str, str]) -> str:
 
 <img src="assets/snake.svg" width="100%" alt="contribution snake" />
 
-**GitHub profile:** [@{github_username}]({github_url})
-
-**Featured project**
-{featured_links}
-
 <br><br>
 
 <img src="https://img.shields.io/badge/STATUS-{status_badge}-{t["badge1"]}?style=for-the-badge&labelColor={t["label_bg"]}" alt="status: {status}" />
@@ -811,8 +801,6 @@ def render_readme(t: dict[str, str]) -> str:
 <br><br>
 
 <img src="assets/footer.svg" width="100%" alt="connection stable - see you in the wired" />
-
-<sub>Built with <a href="https://github.com/Gh0st2222/wired-github-profile">wired-github-profile</a>.</sub>
 
 </div>
 '''

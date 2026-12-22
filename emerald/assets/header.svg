@@ -89,7 +89,7 @@
     <animate attributeName="opacity" calcMode="discrete" dur="1.1s" repeatCount="indefinite"
       keyTimes="0;0.5" values="1;0"/>
   </rect>
-  <text x="60" y="246" font-size="13.5" fill="#64947e" letter-spacing="1">Informatics Engineering Student · IoT &amp; Homelab Tinkerer · Practicum Assistant  ·  discord dms open</text>
+  <text x="60" y="246" font-size="13.5" fill="#64947e" letter-spacing="1">IoT · Homelab · Practicum Asst  ·  discord dms open</text>
 
   <!-- CRT scanlines + sweep band -->
   <rect width="1000" height="370" fill="url(#scan)"/>

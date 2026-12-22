@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Kuusetsu - the wired" />
 
-<img src="assets/terminal.svg" width="100%" alt="terminal: Kuusetsu23 // Informatics Engineering Student · IoT &amp; Homelab Tinkerer · Practicum Assistant; BUILDING &amp; LEARNING; contact: Discord DMs." />
+<img src="assets/terminal.svg" width="100%" alt="terminal: Kuusetsu23 // IoT · Homelab · Practicum Asst; BUILDING &amp; LEARNING; contact: Discord DMs." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -20,11 +20,6 @@
 
 <img src="assets/snake.svg" width="100%" alt="contribution snake" />
 
-**GitHub profile:** [@Kuusetsu23](https://github.com/Kuusetsu23)
-
-**Featured project**
-- [Kuusetsu23/Homelab](https://github.com/Kuusetsu23/Homelab)
-
 <br><br>
 
 <img src="https://img.shields.io/badge/STATUS-BUILDING_AND_LEARNING-e6e8ee?style=for-the-badge&labelColor=0a0a0c" alt="status: BUILDING &amp; LEARNING" />
@@ -35,7 +30,5 @@
 <br><br>
 
 <img src="assets/footer.svg" width="100%" alt="connection stable - see you in the wired" />
-
-<sub>Built with <a href="https://github.com/Gh0st2222/wired-github-profile">wired-github-profile</a>.</sub>
 
 </div>
