@@ -1,0 +1,26 @@
+{
+  "username": "Kuusetsu",
+  "github_username": "Kuusetsu23",
+  "display_name": "Kuusetsu",
+  "alias": "Kuusetsu23",
+  "tagline": "Informatics Engineering Student · IoT & Homelab Tinkerer · Practicum Assistant",
+  "role": "Informatics Engineering Student · IoT & Homelab Tinkerer · Practicum Assistant",
+  "mode": "Homelab & IoT",
+  "status": "BUILDING & LEARNING",
+  "contact": "Discord DMs",
+  "contact_url": "https://discord.com/users/781402802919309314",
+  "since": "N/A",
+  "about": [
+    "I study Informatics Engineering at Universitas Tadulako and serve as a practicum assistant.",
+    "I self-host on an HP EliteDesk with CasaOS, Home Assistant, and Docker.",
+    "I build IoT projects with ESP32 and ESPHome.",
+    "I enjoy tinkering with reliable, self-hosted systems and connected devices."
+  ],
+  "featured_projects": [
+    {
+      "name": "Kuusetsu23/Homelab",
+      "url": "https://github.com/Kuusetsu23/Homelab",
+      "description": "Homelab, self-hosted services, and IoT projects"
+    }
+  ]
+}

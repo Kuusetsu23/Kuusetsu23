@@ -1,49 +1,41 @@
-<h1 align="center">Hey 👋What's Up?</h1>
-
-###
-
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="60" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="60" alt="go logo"  />
+
+<img src="assets/header.svg" width="100%" alt="Kuusetsu - the wired" />
+
+<img src="assets/terminal.svg" width="100%" alt="terminal: Kuusetsu23 // Informatics Engineering Student · IoT &amp; Homelab Tinkerer · Practicum Assistant; BUILDING &amp; LEARNING; contact: Discord DMs." />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/cards.svg" width="100%" alt="Identity: Kuusetsu. Availability: BUILDING &amp; LEARNING, Discord DMs." />
+
+<img src="assets/languages.svg" width="100%" alt="Programming languages used by Kuusetsu, automatically gathered from GitHub contributions" />
+
+<img src="assets/telemetry.svg" width="100%" alt="GitHub contribution telemetry, streaks, weekday cadence and 52-week waveform" />
+
+<img src="assets/about.svg" width="100%" alt="I study Informatics Engineering at Universitas Tadulako and serve as a practicum assistant. I self-host on an HP EliteDesk with CasaOS, Home Assistant, and Docker. I build IoT projects with ESP32 and ESPHome. I enjoy tinkering with reliable, self-hosted systems and connected devices." />
+
+<img src="assets/oss.svg" width="100%" alt="Featured public repositories and open-source contributions" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/snake.svg" width="100%" alt="contribution snake" />
+
+**GitHub profile:** [@Kuusetsu23](https://github.com/Kuusetsu23)
+
+**Featured project**
+- [Kuusetsu23/Homelab](https://github.com/Kuusetsu23/Homelab)
+
+<br><br>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING_AND_LEARNING-ff1f4b?style=for-the-badge&labelColor=0b0b14" alt="status: BUILDING &amp; LEARNING" />
+<a href="https://discord.com/users/781402802919309314"><img src="https://img.shields.io/badge/DISCORD-DMs_OPEN-00e5ff?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0b14" alt="Discord DMs" /></a>
+<img src="https://img.shields.io/badge/STATS-AUTO_SYNC_12H-ff1f4b?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0b0b14" alt="auto-sync every 12 hours" />
+<a href="https://github.com/Kuusetsu23"><img src="https://komarev.com/ghpvc/?username=Kuusetsu23&label=CONNECTIONS&color=ff1f4b&style=for-the-badge" alt="profile views" /></a>
+
+<br><br>
+
+<img src="assets/footer.svg" width="100%" alt="connection stable - see you in the wired" />
+
+<sub>Built with <a href="https://github.com/Gh0st2222/wired-github-profile">wired-github-profile</a>.</sub>
+
 </div>
-
-###
-
-<div align="center">
-  <a href="www.linkedin.com/in/moh-fiqhi-84ba612a9" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="microsoft-outlook logo"  />
-  <a href="https://tryhackme.com/p/mohammadfiqhi23" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=88cc14&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="tryhackme logo"  />
-  </a>
-</div>
-
-###
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Kuusetsu23&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuusetsu23/Kuusetsu23/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kuusetsu23/Kuusetsu23/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Kuusetsu23/Kuusetsu23/output/pacman-contribution-graph.svg">
-</picture>
-
-###

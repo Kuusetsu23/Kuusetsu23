@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 226" width="1000" height="226" role="img" aria-label="How I work: I study Informatics Engineering at Universitas Tadulako and serve as a practicum assistant. I self-host on an HP EliteDesk with CasaOS, Home Assistant, and Docker. I build IoT projects with ESP32 and ESPHome. I enjoy tinkering with reliable, self-hosted systems and connected devices.">
+<defs>
+  <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0b14"/>
+    <stop offset="1" stop-color="#150a14"/>
+  </linearGradient>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace}</style>
+<polygon points="16,0 1000,0 1000,206 984,222 0,222 0,16" fill="url(#abg)" stroke="#ff1f4b" stroke-width="1.5" stroke-opacity="0.85">
+  <animate attributeName="stroke-opacity" values="0.45;0.98;0.45" dur="4.4s" repeatCount="indefinite"/>
+</polygon>
+<text x="28" y="40" font-size="14" letter-spacing="4" font-weight="700" fill="#ff1f4b">// HOW I WORK</text>
+<text x="972" y="40" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#757e9d">PROTOCOLS: 04</text>
+<line x1="28" y1="56" x2="972" y2="56" stroke="#757e9d" stroke-opacity=".35"/>
+
+<text x="28" y="96" font-size="12" fill="#757e9d">01</text><text x="64" y="96" font-size="15.5" xml:space="preserve"><tspan fill="#ff1f4b">&gt; </tspan><tspan fill="#dfe3f0">I study Informatics Engineering at Universitas Tadulako and serve as a practicum assistant.</tspan></text><text x="28" y="128" font-size="12" fill="#757e9d">02</text><text x="64" y="128" font-size="15.5" xml:space="preserve"><tspan fill="#ff1f4b">&gt; </tspan><tspan fill="#dfe3f0">I self-host on an HP EliteDesk with CasaOS, Home Assistant, and Docker.</tspan></text><text x="28" y="160" font-size="12" fill="#757e9d">03</text><text x="64" y="160" font-size="15.5" xml:space="preserve"><tspan fill="#ff1f4b">&gt; </tspan><tspan fill="#dfe3f0">I build IoT projects with ESP32 and ESPHome.</tspan></text><text x="28" y="192" font-size="12" fill="#757e9d">04</text><text x="64" y="192" font-size="15.5" xml:space="preserve"><tspan fill="#ff1f4b">&gt; </tspan><tspan fill="#dfe3f0">I enjoy tinkering with reliable, self-hosted systems and connected devices.</tspan></text>
+
+<path d="M960 210h24" stroke="#00e5ff" stroke-width="2" stroke-opacity=".75"/>
+<path d="M14 26V14h12" fill="none" stroke="#ff1f4b" stroke-width="1.5" stroke-opacity=".7"/>
+</svg>

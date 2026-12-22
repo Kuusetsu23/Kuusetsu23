@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 242" width="1000" height="242" role="img" aria-label="identity and availability: Kuusetsu, BUILDING &amp; LEARNING, Discord DMs">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0c0716"/>
+    <stop offset="1" stop-color="#150b24"/>
+  </linearGradient>
+  <filter id="cglow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace}</style>
+
+<g transform="translate(0 0)">
+  <polygon points="16,0 488,0 488,218 472,234 0,234 0,16" fill="url(#cbg)" stroke="#7a1fff" stroke-width="1.5" stroke-opacity="0.85">
+    <animate attributeName="stroke-opacity" values="0.45;0.98;0.45" dur="4s" repeatCount="indefinite"/>
+  </polygon>
+  <text x="28" y="40" font-size="14" letter-spacing="4" font-weight="700" fill="#b44cff">// IDENTITY</text>
+  <text x="460" y="40" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#8679a3">ID:0x2222</text>
+  <line x1="28" y1="56" x2="460" y2="56" stroke="#8679a3" stroke-opacity=".35"/>
+  <text x="28" y="92" font-size="15" fill="#8679a3">handle</text>
+  <text x="190" y="92" font-size="15" font-weight="700" fill="#f8f2ff">Kuusetsu</text>
+  <text x="28" y="124" font-size="15" fill="#8679a3">alias</text>
+  <text x="190" y="124" font-size="15" font-weight="700" fill="#e9e1f5">Kuusetsu23</text>
+  <text x="28" y="156" font-size="15" fill="#8679a3">role</text>
+  <text x="190" y="156" font-size="15" font-weight="700" fill="#ff4fd8">Informatics Engineering Student · IoT &amp; Homelab Tinkerer · Practicum Assistant</text>
+  <text x="28" y="188" font-size="15" fill="#8679a3">mode</text>
+  <text x="190" y="188" font-size="15" font-weight="700" fill="#e9e1f5">Homelab &amp; IoT</text>
+  <text x="28" y="216" font-size="12" fill="#8679a3">since</text>
+  <text x="190" y="216" font-size="12" fill="#ff4fd8">N/A · the wired</text>
+  <path d="M448 222h24" stroke="#ff4fd8" stroke-width="2" stroke-opacity=".75"/>
+  <path d="M14 26V14h12" fill="none" stroke="#b44cff" stroke-width="1.5" stroke-opacity=".7"/>
+</g>
+
+<g transform="translate(512 0)">
+  <polygon points="16,0 488,0 488,218 472,234 0,234 0,16" fill="url(#cbg)" stroke="#7a1fff" stroke-width="1.5" stroke-opacity="0.85">
+    <animate attributeName="stroke-opacity" values="0.45;0.98;0.45" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+  </polygon>
+  <text x="28" y="40" font-size="14" letter-spacing="4" font-weight="700" fill="#b44cff">// AVAILABILITY</text>
+  <text x="460" y="40" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#8679a3">TX:OPEN</text>
+  <line x1="28" y1="56" x2="460" y2="56" stroke="#8679a3" stroke-opacity=".35"/>
+  <text x="28" y="92" font-size="15" fill="#8679a3">status</text>
+  <circle cx="198" cy="87" r="4.8" fill="#b44cff" filter="url(#cglow)">
+    <animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="212" y="92" font-size="15" font-weight="800" fill="#b44cff">ONLINE</text>
+  <text x="28" y="124" font-size="15" fill="#8679a3">layer</text>
+  <text x="190" y="124" font-size="15" font-weight="700" fill="#f8f2ff">07</text>
+  <text x="28" y="156" font-size="15" fill="#8679a3">work</text>
+  <rect x="184" y="139" width="222" height="24" rx="4" fill="#b44cff" fill-opacity="0.14" stroke="#b44cff" stroke-opacity="0.65"/>
+  <text x="295" y="156" text-anchor="middle" font-size="13.5" font-weight="800" fill="#f8f2ff">BUILDING &amp; LEARNING</text>
+  <text x="28" y="188" font-size="15" fill="#8679a3">contact</text>
+  <text x="190" y="188" font-size="15" font-weight="700" fill="#ff4fd8">Discord DMs</text>
+  <text x="28" y="216" font-size="12" fill="#8679a3">signal</text>
+  <text x="190" y="216" font-size="12" fill="#ff4fd8">stable · low latency</text>
+  <path d="M448 222h24" stroke="#ff4fd8" stroke-width="2" stroke-opacity=".75"/>
+  <path d="M14 26V14h12" fill="none" stroke="#b44cff" stroke-width="1.5" stroke-opacity=".7"/>
+</g>
+</svg>

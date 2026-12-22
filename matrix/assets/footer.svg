@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 160" width="1000" height="160" role="img" aria-label="connection stable - see you in the wired">
+<defs>
+  <linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#030d06"/>
+    <stop offset="1" stop-color="#010a04"/>
+  </linearGradient>
+  <filter id="glow" x="-5%" y="-50%" width="110%" height="200%">
+    <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="fframe"><rect width="1000" height="160" rx="10"/></clipPath>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace}</style>
+<g clip-path="url(#fframe)">
+  <rect width="1000" height="160" fill="url(#fbg)"/>
+  <line x1="50" y1="0" x2="50" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="100" y1="0" x2="100" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="150" y1="0" x2="150" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="200" y1="0" x2="200" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="250" y1="0" x2="250" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="300" y1="0" x2="300" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="350" y1="0" x2="350" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="400" y1="0" x2="400" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="450" y1="0" x2="450" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="500" y1="0" x2="500" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="550" y1="0" x2="550" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="600" y1="0" x2="600" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="650" y1="0" x2="650" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="700" y1="0" x2="700" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="750" y1="0" x2="750" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="800" y1="0" x2="800" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="850" y1="0" x2="850" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="900" y1="0" x2="900" y2="160" stroke="#589c72" stroke-opacity="0.06"/><line x1="950" y1="0" x2="950" y2="160" stroke="#589c72" stroke-opacity="0.06"/>
+  <line x1="0" y1="70" x2="1000" y2="70" stroke="#589c72" stroke-opacity=".14" stroke-dasharray="3 5"/>
+  <path d="M0 70H120L135 70L150 28L165 106L180 54L195 70H470L485 70L500 22L515 114L530 50L545 70H820L835 70L850 28L865 106L880 54L895 70H1000" pathLength="1000" fill="none" stroke="#00ff66" stroke-opacity=".18" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M0 70H120L135 70L150 28L165 106L180 54L195 70H470L485 70L500 22L515 114L530 50L545 70H820L835 70L850 28L865 106L880 54L895 70H1000" pathLength="1000" fill="none" stroke="#00ff66" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="230 1000" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="230" to="-1000" dur="4.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 70H120L135 70L150 28L165 106L180 54L195 70H470L485 70L500 22L515 114L530 50L545 70H820L835 70L850 28L865 106L880 54L895 70H1000" pathLength="1000" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-opacity=".75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="60 1000">
+    <animate attributeName="stroke-dashoffset" from="230" to="-1000" dur="4.2s" repeatCount="indefinite"/>
+  </path>
+  <text x="26" y="136" font-size="10" letter-spacing="2" fill="#589c72">PROTO: NAVI-7</text>
+  <text x="500" y="136" text-anchor="middle" font-size="12" letter-spacing="4" fill="#b6ffd3">CONNECTION STABLE  //  SEE YOU IN THE WIRED</text>
+  <text x="974" y="136" text-anchor="end" font-size="10" letter-spacing="2" fill="#00ff66">SIGNAL: 100%</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="158.5" rx="10" fill="none" stroke="#0f7a3a" stroke-opacity=".9" stroke-width="1.5"/>
+<path d="M16 144h22M962 144h22" stroke="#00ff66" stroke-opacity=".45" stroke-width="1.2"/>
+</svg>
